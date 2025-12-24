@@ -18,6 +18,12 @@ const posts = [
         img: "/l1.webp"
     },
     {
+        title: "Lens Nav",
+        tag: "LAB",
+        href: "/lab/lens-nav",
+        img: "/lens.webp"
+    },
+    {
         title: "Theme Toggle",
         tag: "LAB",
         href: "/lab/theme-toggle",
